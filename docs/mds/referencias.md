@@ -24,7 +24,7 @@ Borges, L. A. B. (2013). Atributos químicos, acúmulo de carbono e nitrogênio 
 
 Borghi, E., MAGALHAES, P., Pereira Filho, I. A., & PEREIRA FILHO, I. A. (2023). Ecofisiologia do milho segunda safra para alta produtividade.
 
-Brandani, C. B., Abbruzzini, T. F., Williams, S., Easter, M., Pellegrino Cerri, C. E., & Paustian, K. (2015). Simulation of management and soil interactions impacting SOC dynamics in sugarcane using the CENTURY Model. Gcb Bioenergy, 7(4), 646-657.
+Brandani, C. B., Abbruzzini, T. F., Williams, S., Easter, M., Pellegrino Cerri, C. E., & Paustian, K. (2015). Simulation of management and soil interactions impacting SOC dynamics in sugarcane using the CENTURY Model. GCB Bioenergy, 7(4), 646-657.
 
 Bustamante, M. M., de Brito, D. Q., Kozovits, A. R., Luedemann, G., de Mello, T. R., de Siqueira Pinto, A., ... & Takahashi, F. S. (2012). Effects of nutrient additions on plant biomass and diversity of the herbaceous-subshrub layer of a Brazilian savanna (Cerrado). Plant Ecology, 213(5), 795-808.
 
