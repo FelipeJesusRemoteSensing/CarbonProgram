@@ -62,7 +62,7 @@ Com base na planilha síntese, foram selecionadas fazendas e talhões específic
 
 ## Plano Amostral
 
-O plano amostral na Figura 4 foi utilizado para toda a amostragem realizada em campo. Para cada talhão, foi realizada uma seleção aleatória de três regiões de 1 ha onde seriam coletados amostras indeformadas para estimativas de densidade, e deformados para análise de granulometria, pH e carbono. As amostras indeformadas foram retiradas do ponto central da área amostral com amostrador de impacto em camadas **0 - 5, 5 - 10, 10 - 20, e 20 - 30 cm** e transferidos para sacola para reutilização do anel kopek com volume conhecido. 
+O plano amostral na Figura 4 foi utilizado para toda a amostragem realizada em campo. Para cada talhão, foi realizada uma seleção aleatória de três regiões de 1 ha onde seriam coletados amostras indeformadas para estimativas de densidade, e deformadas para análise de granulometria, pH e carbono. As amostras indeformadas foram retiradas do ponto central da área amostral com amostrador de impacto em camadas **0 - 5, 5 - 10, 10 - 20, e 20 - 30 cm** e transferidos para sacola para reutilização do anel kopek com volume conhecido. 
 
 Em volta da amostra indeformada, 5 pontos entre uma distância de **3 m** do ponto central foram amostrados com trado sonda para compor uma amostra composta nas profundidades de **0 - 10, 10 - 20, e 20 - 30 cm** (amostra deformada). As amostras foram depositadas em um balde e misturadas. Em seguida, uma porção de 500 g de cada profundidade foi separada e seca ao ar livre para ser transportada ao laboratório.
 
