@@ -22,7 +22,7 @@ A documentação completa, incluindo metodologias, requisitos de modelagem e ref
 O projeto conta com scripts automatizados para processamento de dados geoespaciais e execução do modelo Century. Os principais fluxos incluem:
 
 - **Extração de Dados:** Scripts GEE para download de variáveis climáticas e uso da terra.
-- **Modelagem para ponto amostral** Rotinas em R para rodar o modelo Century para amostra de solo.
+- **Modelagem para ponto amostral:** Rotinas em R para rodar o modelo Century para amostra de solo.
 - **Modelagem espacializada para talhão:** Rotinas em R para rodar o modelo Century em escala de talhão.
 - **Verificação dos arquivos:** Ferramentas em Python para verificação de integridade do banco de dados.
 
