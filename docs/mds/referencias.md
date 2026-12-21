@@ -116,7 +116,7 @@ Santos, C. O., de Siqueira Pinto, A., Dos Santos, M. P., Alves, B. J. R., Neto, 
 
 Silva, F. D., Scopel, E., Oliveira, M. D., Almeida, S. D., Xavier, J. H. V., & Cordeiro, L. A. Plantio direto de milho para pequenos produtores do cerrado: potencial de produção de grãos e biomassa. SIMPÓSIO NACIONAL CERRADO, 9.
 
-Silva-Olaya, A. M., & Cerri, C. C. (2014). Soil organic carbon dynamics in sugarcane crop in south-central Brazil (Doctoral dissertation, PhD Thesis. Escola Superior de Agricultura Luiz de Queiroz (ESALQ/USP). 101 pp. Available at: http://www. teses. usp. br/teses/disponiveis/11/11140/tde-12082014-144101.(accessed 10 July 2015)).
+Silva-Olaya, A. M., & Cerri, C. C. (2014). Soil organic carbon dynamics in sugarcane crop in south-central Brazil (Doctoral dissertation, PhD Thesis. Escola Superior de Agricultura Luiz de Queiroz (ESALQ/USP). 101 pp. Available at: http://www.teses.usp.br/teses/disponiveis/11/11140/tde-12082014-144101.(accessed 10 July 2015)).
 
 Silva-Olaya, A. M., Cerri, C. E., Williams, S., Cerri, C. C., Davies, C. A., & Paustian, K. (2017). Modelling SOC response to land use change and management practices in sugarcane cultivation in South-Central Brazil. Plant and Soil, 410(1), 483-498.
 
