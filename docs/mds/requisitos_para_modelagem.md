@@ -118,7 +118,7 @@ Foi realizada uma revisão da literatura para obtenção de dados de referência
 ![Calibração](../base_dados/images/calval.png)
 *Figura 6. Mapa da área de estudo (bioma Cerrado), com a localização dos sítios de calibração (0-20 cm) para os cultivos de: A) cana de açúcar e B) milho.*
 
-A revisão bibliográfica para obtenção de dados de carbono na biomassa da cana de açúcar (Figura 7A) e biomassa e grãos do milho (Figura 7B) precisou incluir dados amostrados em outras regiões do Brasil, uma vez que o número de referências encontradas considerando somente o Cerrado foi muito baixa. Para trabalhos que apresentavam apenas dados de matéria seca a conversão para carbono foi realizada considerando o fator de conversão de **50%** (IPCC, 2006).
+A revisão bibliográfica para obtenção de dados de carbono na biomassa da cana de açúcar (Figura 7A) e biomassa e grãos do milho (Figura 7B) precisou incluir dados amostrados em outras regiões do Brasil, uma vez que o número de referências encontradas considerando somente o Cerrado foi muito baixo. Para trabalhos que apresentavam apenas dados de matéria seca a conversão para carbono foi realizada considerando o fator de conversão de **50%** (IPCC, 2006).
 
 ![Referência Cana](../base_dados/images/referencia1.png)
 *Figura 7A. Valores de referência de carbono na biomassa aérea e radicular da cana de açúcar no Brasil.*
