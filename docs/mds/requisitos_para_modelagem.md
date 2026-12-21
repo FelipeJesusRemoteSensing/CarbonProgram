@@ -102,7 +102,7 @@ Os solos do Mato Grosso variam entre franco-arenoso e areia franca, e os de Goi�
 ## Coletas em Campo
 
 A coleta na região central foi realizada entre os dias 3 e 28 de Julho de 2025; a amostragem de solo ocorreu em 13 fazendas e 28 talhões. Outras 4 fazendas e 7 talhões integraram a coleta na região do Matopiba no mês de Agosto de 2025. 
-No total, 649 amostras foram coletadas (**371 indeformadas e 278 deformadas**) nas 17 fazendas e 35 talhões (Figura 5). Todas os resultados das amostras foram recebidos no final de Janeiro de 2026.
+No total, 649 amostras foram coletadas (**371 indeformadas e 278 deformadas**) nas 17 fazendas e 35 talhões (Figura 5). Todos os resultados das amostras foram recebidos no final de Janeiro de 2026.
 
 ![Distribuição de amostras](../base_dados/images/distribuicao_amostras.png){ width="100%" }
 *Figura 5. Distribuição das fazendas selecionadas para coleta de amostras de carbono no solo.*
