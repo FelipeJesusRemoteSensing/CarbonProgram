@@ -82,7 +82,7 @@ Nicoloso, R. Da S.; Lovato, T.; Senhor, T. C.; Sattler, R. A. Produção de grã
 
 Oliveira, C. (2012). Plantio mecanizado de cana-de-açúcar: aspectos operacionais e econômicos (Doctoral dissertation, Escola Superior de Agricultura “Luiz de Queiroz”).
 
-Oliveira, D. M., Williams, S., Cerri, C. E., & Paustian, K. (2017). Predicting soil C changes over sugarcane expansion in Brazil using the DayCent model. Gcb Bioenergy, 9(9), 1436-1446.
+Oliveira, D. M., Williams, S., Cerri, C. E., & Paustian, K. (2017). Predicting soil C changes over sugarcane expansion in Brazil using the DayCent model. GCB Bioenergy, 9(9), 1436-1446.
 
 Oliveira, E. R. D., Silva, J. R., Baumann, L. R. F., Miziara, F., Ferreira, L. G., & Merelles, L. R. D. O. (2022). Technology and degradation of pastures in livestock in the Brazilian Cerrado. Sociedade & natureza, 32, 585-596.
 
