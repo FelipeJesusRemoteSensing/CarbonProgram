@@ -52,7 +52,7 @@ O Laboratório de Sensoriamento Remoto e Geoprocessamento da Universidade Federa
 ```mermaid
 flowchart LR
     A[Dados Satelitários e de Campo] --> B[Processamento<br>Espacial · Modelo Century]
-    B --> C[Estimativa<br>de Carbono Orgânico<br> do Solo]
+    B --> C[Estimativa<br>de Carbono Orgânico<br>do Solo]
     C --> D[Validação · Campo <br> Protocolo de Verificação e Reprodução]
 
 ```
