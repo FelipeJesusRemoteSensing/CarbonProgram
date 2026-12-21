@@ -153,7 +153,7 @@ Entre os parâmetros encontrados e testados para o cultivo de milho os que apres
 Os parâmetros ajustados diferem para sítios com milho simulado como safra principal e segunda safra. Isso porque geralmente há diferença entre as variedades de milho usadas na safra principal e na safrinha para a qual costuma-se escolher híbridos de ciclo mais curto, com rápido desenvolvimento inicial, e maior tolerância ao estresse hídrico. Já na safra principal há maior disponibilidade hídrica e período de crescimento, permitindo uso de ciclos mais longos e voltados a um maior potencial produtivo (Borghi et al., 2023). Na figura 10 é possível observar a relação entre os estoques de carbono do solo mensurados e simulados pelo modelo para os sítios com milho na safra principal (Figura 10A) e na segunda safra (Figura 10B).
 
 ![Calibração de Milho](../base_dados/images/ref5.png)
-*Figura 10. Calibração de milho safra (A) e safrinha (B) para estoques de carbono orgânico no solo para o profundidade de 0-20 cm.*
+*Figura 10. Calibração de milho safra (A) e safrinha (B) para estoques de carbono orgânico no solo para a profundidade de 0-20 cm.*
 
 ---
 - [Referenciais Teóricos](referencias_conceituais.md)
